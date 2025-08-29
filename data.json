@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Estudiar",
+      "description": "Momento de estudio",
+      "category": "Estudio",
+      "done": true,
+      "createdAt": 1755957758768,
+      "completedAt": 1755957786386
+    }
+  ],
+  "lastId": 1,
+  "categories": [
+    "Estudio",
+    "Trabajo",
+    "Personal"
+  ]
+}
